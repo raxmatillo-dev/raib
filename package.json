@@ -1,0 +1,23 @@
+{
+  "name": "raib-learning-app",
+  "version": "1.0.0",
+  "description": "RAIB - Kids Learning Companion with Groq AI",
+  "main": "api/ask.js",
+  "scripts": {
+    "dev": "node backend/server.js",
+    "build": "echo 'Build complete'",
+    "deploy": "vercel",
+    "start": "node backend/server.js"
+  },
+  "keywords": [
+    "education",
+    "ai",
+    "learning",
+    "kids"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": "18.x"
+  }
+}
